@@ -87,3 +87,52 @@ body.natal-campaign .whats-float{transition:opacity .15s,visibility .15s}
 }
 @media(max-width:520px){body.natal-campaign .natal-stage{padding:10px 8px 0}body.natal-campaign .natal-heading h1{font-size:34px}body.natal-campaign .natal-product-art{flex-basis:87vw}body.natal-campaign .natal-peek{width:82px;bottom:87px}body.natal-campaign .natal-header-bells{right:70px}}
 @media(prefers-reduced-motion:reduce){body.natal-campaign .natal-header-bells svg,body.natal-campaign .natal-sparkles span,body.natal-campaign .natal-farewell:before,body.natal-campaign .natal-farewell:after{animation:none!important}body.natal-campaign .natal-peek{display:none!important}body.natal-campaign .natal-product-art{transition:none!important}body.natal-campaign .natal-products-scroll{scroll-behavior:auto!important}}
+
+
+/* FLOW OS 2026-12-04 / campanha natalina - alteracoes restritas a /natal/ */
+/* A guirlanda acompanha o cabecalho no fluxo; nao acompanha a rolagem. */
+body.natal-campaign .site-header{position:relative!important;top:auto!important;height:113px;min-height:113px;padding-top:29px;overflow:visible}
+body.natal-campaign .site-header .brand,body.natal-campaign .site-header .nav,body.natal-campaign .site-header .nav-toggle{z-index:5}
+body.natal-campaign .site-header .brand img{max-height:74px}
+body.natal-campaign .natal-garland{position:absolute;inset:0 0 auto;width:100%;height:48px;overflow:hidden;pointer-events:none;z-index:2}
+body.natal-campaign .natal-garland img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;user-select:none}
+body.natal-campaign .natal-header-bells{position:absolute!important;top:5px!important;right:clamp(10px,4vw,72px)!important;width:86px;height:48px;z-index:3;pointer-events:none}
+/* Uma arte oficial por vez; desktop usa toda a largura disponivel. */
+body.natal-campaign .natal-products-scroll{display:flex!important;flex-wrap:nowrap;gap:0!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;scrollbar-width:none;-ms-overflow-style:none;overscroll-behavior-inline:contain;scroll-behavior:smooth;padding:4px 0 18px!important}
+body.natal-campaign .natal-products-scroll::-webkit-scrollbar{display:none}
+body.natal-campaign .natal-product-art{flex:0 0 100%!important;width:100%;max-width:100%;scroll-snap-align:start;scroll-snap-stop:always;transform:none!important}
+body.natal-campaign .natal-product-art img{width:100%;height:auto;object-fit:contain}
+body.natal-campaign .natal-products-nav{display:flex!important;align-items:center;justify-content:center;gap:16px;margin-top:8px}
+body.natal-campaign .natal-products-nav button{border-radius:50%;width:49px;height:49px;display:grid;place-items:center;border:1.5px solid #bd8b50;background:#fff9f2;color:#8e2145;font-size:29px;cursor:pointer;box-shadow:0 4px 14px rgba(115,27,60,.1)}
+body.natal-campaign .natal-products-nav button:disabled{opacity:.6;cursor:not-allowed}
+body.natal-campaign .natal-products-nav #natal-counter{font-size:15px;font-weight:800;color:#76344d;min-width:60px;text-align:center;font-variant-numeric:tabular-nums}
+body.natal-campaign .natal-products-nav .natal-play-pause{width:39px;height:39px;font-size:16px;border-color:#e1c5ac;box-shadow:none}
+body.natal-campaign .natal-products-nav button:hover{background:#ffe3e8}
+/* CTA de exploracao principal alinhado aos botoes de encomenda. */
+body.natal-campaign .natal-back{margin:34px auto 0;text-align:center}
+body.natal-campaign .natal-back a{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;max-width:100%;padding:17px 38px;border-radius:999px;background:linear-gradient(110deg,#b1004e,#d32169 70%,#a80043);color:#fff!important;text-decoration:none!important;font-size:clamp(16px,1.3vw,19px);font-weight:800;letter-spacing:.01em;border:1px solid #e5c38c;box-shadow:0 13px 28px rgba(124,11,57,.24);transition:transform .2s,box-shadow .2s}
+body.natal-campaign .natal-back a:hover{transform:translateY(-2px);box-shadow:0 16px 35px rgba(124,11,57,.3)}
+/* Preco promocional apenas no catalogo natalino - produtos confirmados. */
+body.natal-campaign .natal-promo-prices{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:11px;row-gap:3px;margin:12px 0 5px}
+body.natal-campaign .natal-promo-old{font-size:15px;color:#8b7278;position:relative;white-space:nowrap}
+body.natal-campaign .natal-promo-old:after{content:"";position:absolute;left:-2px;right:-2px;top:49%;height:1.5px;background:#ce2648;transform:rotate(-2deg)}
+body.natal-campaign .natal-promo-new{color:#b00046;font-size:clamp(23px,2vw,30px);font-weight:900;letter-spacing:-.02em;white-space:nowrap}
+body.natal-campaign .natal-promo-caption{font-size:12px;color:#805c65;font-weight:600;display:block}
+@media(max-width:900px){
+ body.natal-campaign .site-header{height:99px!important;min-height:99px!important;padding:23px 16px 0!important}
+ body.natal-campaign .site-header .brand img{height:65px;max-width:100px}
+ body.natal-campaign .natal-garland{height:37px}
+ body.natal-campaign .natal-header-bells{width:66px!important;height:36px!important;top:1px!important;right:80px!important}
+ body.natal-campaign .natal-product-art{flex:0 0 100%!important}
+ body.natal-campaign .natal-products-scroll{padding:2px 0 16px!important;scroll-padding-inline:0}
+ body.natal-campaign .natal-products-nav{gap:12px;margin-top:4px}
+ body.natal-campaign .natal-peek{width:126px!important;max-width:31vw!important;bottom:90px}
+}
+@media(max-width:520px){
+ body.natal-campaign .site-header{height:96px!important;min-height:96px!important;padding:22px 13px 0!important}
+ body.natal-campaign .natal-garland{height:34px}
+ body.natal-campaign .natal-header-bells{right:69px!important;width:57px!important}
+ body.natal-campaign .natal-peek{width:110px!important;max-width:32vw!important;bottom:83px}
+ body.natal-campaign .natal-back a{width:100%;min-height:62px;padding:16px 20px}
+}
+@media(prefers-reduced-motion:reduce){body.natal-campaign .natal-products-scroll{scroll-behavior:auto!important}body.natal-campaign .natal-back a{transition:none!important}}
