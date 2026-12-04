@@ -20,7 +20,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Natal Delícias da Cida | Chocotones Artesanais</title>
   <meta name="description" content="Natal Delícias da Cida: chocotones com massa artesanal e recheios generosos. Conheça os sabores e encomende em Paranaíba-MS." />
-  <meta name="theme-color" content="#e84b7f" />
+  <meta name="theme-color" content="#a90046" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:url" content="https://deliciasdacidapba.com.br/natal/" />
@@ -46,17 +46,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="natal/natal.css" />
+
   <link rel="stylesheet" href="catalogo-premium.css" /><link rel="stylesheet" href="cida-livros-nav.css" />
+  <link rel="stylesheet" href="natal/natal.css" />
 </head>
-<body>
+<body class="natal-campaign">
   <!-- Google Tag Manager (noscript) -->
 
   <!-- End Google Tag Manager (noscript) -->
   <header class="site-header" id="inicio">
-    <a class="brand" href="/natal/#inicio" aria-label="Delícias da Cida"><img src="assets/logo.png" alt="Delícias da Cida"></a>
-    <button class="nav-toggle" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+    <a class="brand" href="/natal/#inicio" aria-label="Delícias da Cida"><img src="/natal/assets/logo-oficial-natal.png" alt="Delícias da Cida — Especial de Natal"></a>
+    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav" onclick="toggleMenu()">☰</button>
     <nav class="nav" id="nav">
+      <a href="/natal/#natal-chocotones">Natal</a>
       <a href="/natal/#monte">Monte sua Delícia</a>
       <a href="/natal/#vida-delicia">Vida Delícia</a>
       <a href="/natal/#noivos">Noivos</a>
@@ -72,34 +74,44 @@
 
   <audio id="bgFlowAudio" src="assets/audio/bg-flow.mp3" preload="metadata" loop></audio>
 
+  <div class="natal-header-bells" aria-hidden="true"><svg viewBox="0 0 140 68" xmlns="http://www.w3.org/2000/svg"><path d="M33 0v26M98 0v18" stroke="#f7d69f" stroke-width="2"/><g fill="#e6b95f" stroke="#9e6725" stroke-width="1.8"><path d="M18 48q15-8 15-24 0 16 15 24Z"/><path d="M84 43q14-8 14-25 0 17 14 25Z"/></g><circle cx="33" cy="51" r="4" fill="#b98023"/><circle cx="98" cy="45" r="4" fill="#b98023"/><path d="M10 0q12 9 23 0t25 0t27 0t25 0" fill="none" stroke="#377f5a" stroke-width="6" stroke-linecap="round"/></svg></div>
   <main>
-    <!-- FLOW NATAL 2026: seção adicional, sem alterar o conteúdo da home original. -->
-    <section class="natal-hero" id="natal-inicio" aria-labelledby="natal-title">
-      <div class="natal-hero__inner">
-        <div class="natal-hero__copy">
-          <span class="natal-kicker">Delícias da Cida · Especial de Natal</span>
-          <h1 id="natal-title">O Natal fica ainda mais <em>delicioso.</em></h1>
-          <p>Chocotones com massa feita do zero e recheios generosos para surpreender quem você ama.</p>
-          <div class="natal-hero__actions"><a class="natal-btn" href="/natal/#natal-chocotones">Conheça nossos chocotones</a><a class="natal-btn natal-btn--outline" href="https://wa.me/5567981032677?text=Ol%C3%A1%2C%20Cida%21%20Quero%20encomendar%20chocotones%20para%20o%20Natal." target="_blank" rel="noopener">Encomendar pelo WhatsApp</a></div>
-          <div class="natal-hero__facts"><span>✦ Massa 100% artesanal</span><span>✦ Recheios generosos</span><span>✦ Feitos com carinho</span></div>
-        </div>
-        <div class="natal-hero__visual" aria-hidden="true"><span class="natal-wreath">✧</span><span class="natal-hero__ribbon">Natal com a Cida</span><img src="assets/logo.png" alt="" /></div>
+    <!-- FLOW Natal premium: banners oficiais desktop e mobile; nenhum dado comercial duplicado. -->
+    <section class="natal-stage" id="natal-inicio" aria-label="Especial de Natal Delícias da Cida">
+      <div class="natal-sparkles" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span></div>
+      <div class="natal-stage__picture">
+        <picture>
+          <source media="(max-width: 720px)" srcset="/natal/assets/geral-mobile.webp">
+          <img src="/natal/assets/geral-desktop.webp" alt="Especial de Natal Delícias da Cida: chocotones artesanais, poucas unidades, quase um quilo de delícia" fetchpriority="high" decoding="async" width="1536" height="864">
+        </picture>
       </div>
+      <div class="natal-stage__below"><a class="natal-primary-link" href="#natal-chocotones">Conheça os três sabores <span aria-hidden="true">↓</span></a></div>
     </section>
     <section class="natal-showcase" id="natal-chocotones" aria-labelledby="natal-products-title">
       <div class="natal-showcase__container">
-        <div class="natal-heading"><span class="natal-kicker">Vitrine especial</span><h2 id="natal-products-title">Chocotones para celebrar</h2><p>Escolha seu favorito. Massa 100% artesanal, feita do zero, com muito recheio.</p></div>
-        <div class="natal-highlights" aria-label="Destaques de Natal">
-          <article class="natal-highlight"><div class="natal-highlight__top">TOP 3</div><h3>Ninho com Nutella</h3><p>Creme de Ninho supercremoso e Nutella original.</p><strong>R$ 114,90</strong><a href="/produto?id=5344">Ver produto <span aria-hidden="true">↗</span></a></article>
-          <article class="natal-highlight"><div class="natal-highlight__top">TOP 2</div><h3>Choconinho</h3><p>Brigadeiro trufado cremoso e creme de Ninho.</p><strong>R$ 105,00</strong><a href="/produto?id=5348">Ver produto <span aria-hidden="true">↗</span></a></article>
-          <article class="natal-highlight"><div class="natal-highlight__top">TOP 1</div><h3>Brigadeiro Trufado</h3><p>Brigadeiro trufado cremoso, intenso e generoso.</p><strong>R$ 99,99</strong><a href="/produto?id=5345">Ver produto <span aria-hidden="true">↗</span></a></article>
+        <div class="natal-heading"><span class="natal-kicker">Edição especial de Natal</span><h1 id="natal-products-title">Escolha sua delícia</h1><p>Três sabores artesanais para celebrar os momentos que importam.</p></div>
+        <div class="natal-products-scroll" id="natal-products-scroll" role="region" aria-label="Vitrine dos chocotones de Natal" tabindex="0">
+          <a class="natal-product-art" href="/produto?id=5345" aria-label="Conhecer Brigadeiro Trufado, Top 1, R$ 99,99">
+            <picture><source media="(max-width: 720px)" srcset="/natal/assets/top1-mobile.webp"><img src="/natal/assets/top1-desktop.webp" width="1536" height="864" alt="Top 1: Brigadeiro Trufado, R$ 99,99" loading="lazy" decoding="async"></picture>
+          </a>
+          <a class="natal-product-art" href="/produto?id=5348" aria-label="Conhecer Choconinho, Top 2, R$ 105,00">
+            <picture><source media="(max-width: 720px)" srcset="/natal/assets/top2-mobile.webp"><img src="/natal/assets/top2-desktop.webp" width="1536" height="864" alt="Top 2: Choconinho, R$ 105,00" loading="lazy" decoding="async"></picture>
+          </a>
+          <a class="natal-product-art" href="/produto?id=5344" aria-label="Conhecer Ninho com Nutella, Top 3, R$ 114,90">
+            <picture><source media="(max-width: 720px)" srcset="/natal/assets/top3-mobile.webp"><img src="/natal/assets/top3-desktop.webp" width="1536" height="864" alt="Top 3: Ninho com Nutella, R$ 114,90" loading="lazy" decoding="async"></picture>
+          </a>
         </div>
-        <div class="natal-trust"><span class="natal-trust__seal">MASSA 100% ARTESANAL</span><span>Quase 1 kg de delícia! <small>Produto final aproximadamente 800 g a 1 kg, conforme o recheio.</small></span></div>
-        <div id="natal-live-products" class="natal-live" aria-live="polite"><p id="natal-loading">Carregando outras delícias de Natal do catálogo oficial...</p></div>
-        <p class="natal-back"><a href="/catalogo.html">Explorar o catálogo completo ↗</a></p>
+        <div class="natal-products-nav" aria-label="Navegação da vitrine">
+          <button type="button" id="natal-prev" aria-label="Ver chocotone anterior">‹</button>
+          <span id="natal-counter" aria-live="polite">1 de 3</span>
+          <button type="button" id="natal-next" aria-label="Ver próximo chocotone">›</button>
+        </div>
+        <p class="natal-pieces">Produção artesanal em quantidades limitadas. <a href="https://wa.me/5567981032677?text=Ol%C3%A1%2C%20Cida%21%20Quero%20consultar%20a%20disponibilidade%20dos%20chocotones%20de%20Natal." target="_blank" rel="noopener noreferrer">Consultar disponibilidade</a></p>
+        <div id="natal-live-products" class="natal-live" aria-live="polite"><p id="natal-loading">Carregando o catálogo oficial de chocotones...</p></div>
+        <p class="natal-back"><a href="/catalogo.html">Explorar catálogo completo</a></p>
       </div>
     </section>
-    <!-- Fim do destaque sazonal. A home original permanece abaixo. -->
+    <!-- A home original foi mantida abaixo sem alterações nas seções. -->
 
     <section class="hero hero-01">
       <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
@@ -515,9 +527,10 @@
     <span>Fale com a Cida</span><b aria-hidden="true">☎</b>
   </a>
 
+  <section class="natal-farewell" aria-label="Mensagem de Natal"><span aria-hidden="true">✧ ✦ ✧</span><p>Que o Natal seja doce, acolhedor e cheio de momentos especiais.</p><strong>Com carinho, Delícias da Cida</strong></section>
   <footer class="footer-premium">
     <div class="container footer-inner">
-      <img src="assets/logo.png" alt="Delícias da Cida" class="footer-logo">
+      <img src="/natal/assets/logo-oficial-natal.png" alt="Delícias da Cida — Natal" class="footer-logo">
       <nav><a href="/natal/#inicio">Início</a><a href="/natal/#monte">Monte sua Delícia</a><a href="/natal/#vida-delicia">Vida Delícia</a><a href="/natal/#noivos">Noivos</a><a href="/natal/#festa">Delícia de Festa</a><a href="catalogo.html">Catálogo completo</a><a href="catalogo-de-bolos.html">Livro de Bolos</a><a href="catalogo-doces-gourmet.html">Livro de Doces Gourmet</a><a href="/natal/#localizacao">Localização</a><a href="/natal/#redes-sociais">Redes sociais</a></nav>
       <p>Telefone/WhatsApp: (67) 98103-2677 • contato@deliciasdacidapba.com.br</p>
       <div class="footer-socials">
@@ -533,6 +546,9 @@
     </div>
   </footer>
 
+  <div class="natal-peek" id="natal-peek" aria-hidden="true">
+      <svg viewBox="0 0 176 174" xmlns="http://www.w3.org/2000/svg" focusable="false"><defs><linearGradient id="santaCap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ef314b"/><stop offset="1" stop-color="#a70036"/></linearGradient></defs><path d="M34 81Q27 25 101 14q41-4 50 35l-6 24-91 20Z" fill="url(#santaCap)" stroke="#8c1731" stroke-width="3"/><circle cx="152" cy="56" r="18" fill="#fffaf3" stroke="#e7d5c7" stroke-width="3"/><path d="M29 77Q65 58 145 74l-5 19Q75 72 38 99Z" fill="#fff8f2" stroke="#d8c8c0" stroke-width="3"/><ellipse cx="83" cy="118" rx="51" ry="48" fill="#ffe0c8" stroke="#c48373" stroke-width="3"/><path d="M39 115Q22 141 57 165q27 17 58 1 30-19 21-51-11 15-24 15-13 8-28-1-13 12-26-1Z" fill="#fffaf5" stroke="#ded4cd" stroke-width="3"/><path d="M63 115q21-12 42 0" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/><circle cx="68" cy="105" r="4" fill="#643c36"/><circle cx="101" cy="105" r="4" fill="#643c36"/><ellipse cx="85" cy="119" rx="9" ry="6" fill="#efb2a3"/><path d="M77 137q9 8 17 0" stroke="#aa594d" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="43" cy="116" r="10" fill="#fbcbb7"/><circle cx="128" cy="115" r="10" fill="#fbcbb7"/></svg>
+    </div>
   <div id="aiLoadingOverlay" class="ai-loading-overlay hidden">
     <div class="ai-loading-card"><div class="cake-loader">🍰</div><h3>IA da Cida calculando sua Delícia...</h3><p>Cruzando ocasião, horário, quantidade e estilo para sugerir uma estimativa inicial.</p><div class="progress-wrap"><div id="aiProgressBar" class="progress-bar"></div></div><small>Só um instante...</small></div>
   </div>
