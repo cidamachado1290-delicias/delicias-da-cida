@@ -136,3 +136,84 @@ body.natal-campaign .natal-promo-caption{font-size:12px;color:#805c65;font-weigh
  body.natal-campaign .natal-back a{width:100%;min-height:62px;padding:16px 20px}
 }
 @media(prefers-reduced-motion:reduce){body.natal-campaign .natal-products-scroll{scroll-behavior:auto!important}body.natal-campaign .natal-back a{transition:none!important}}
+
+/* FLOW OS 2026-12-05 — Delicias de Natal; somente /natal/ */
+body.natal-campaign .natal-desserts{position:relative;overflow:hidden;isolation:isolate;padding:58px 18px 88px;background:radial-gradient(circle at 3% 8%,rgba(214,173,85,.12),transparent 20%),radial-gradient(circle at 97% 24%,rgba(175,0,63,.1),transparent 20%),linear-gradient(180deg,#fff9f4 0%,#fff0f1 48%,#fffaf7 100%);border-top:1px solid rgba(185,118,101,.22)}
+body.natal-campaign .natal-desserts:before,body.natal-campaign .natal-desserts:after{content:'✦  ❄  ✦';pointer-events:none;position:absolute;font-size:clamp(22px,3vw,50px);letter-spacing:12px;color:rgba(193,152,77,.28);z-index:0}
+body.natal-campaign .natal-desserts:before{top:34px;left:4%}
+body.natal-campaign .natal-desserts:after{top:36px;right:2%}
+body.natal-campaign .natal-desserts__inner{position:relative;z-index:1;max-width:1210px;margin:0 auto}
+body.natal-campaign .natal-desserts__header{text-align:center;max-width:930px;margin:0 auto 35px}
+body.natal-campaign .natal-desserts__art{display:block;width:min(100%,780px);height:auto;margin:0 auto 2px;object-fit:contain;mix-blend-mode:multiply}
+body.natal-campaign .natal-desserts__eyebrow{display:block;text-transform:uppercase;font-size:12px;letter-spacing:.24em;font-weight:850;color:#ae7833}
+body.natal-campaign .natal-desserts h2,body.natal-campaign .natal-desserts h3,body.natal-campaign .natal-desserts h4{color:#622039;font-family:'Playfair Display',Georgia,serif}
+body.natal-campaign .natal-desserts__header h2{font-size:clamp(35px,4vw,55px);margin:10px 0}
+body.natal-campaign .natal-desserts__header p{max-width:680px;margin:auto;font-size:clamp(15px,1.7vw,19px);color:#805267;line-height:1.65}
+body.natal-campaign .natal-desserts__ranking{max-width:960px;margin:0 auto 50px}
+body.natal-campaign .natal-desserts__rail{display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-inline:contain;border-radius:28px;box-shadow:0 20px 50px rgba(110,36,60,.12)}
+body.natal-campaign .natal-desserts__rail::-webkit-scrollbar{display:none}
+body.natal-campaign .natal-desserts__feature{scroll-snap-align:start;flex:0 0 100%;position:relative;min-height:385px;padding:44px;display:grid;grid-template-columns:minmax(230px,1fr) 1fr;align-items:center;gap:38px;background:linear-gradient(145deg,#fffdfa 25%,#ffe1e7 100%);border:1px solid #efbfcc}
+body.natal-campaign .natal-desserts__feature:has(>.natal-desserts__no-photo){grid-template-columns:1fr}
+body.natal-campaign .natal-desserts__feature>.natal-desserts__photo,body.natal-campaign .natal-desserts__feature>.natal-desserts__no-photo{grid-column:1;grid-row:1;width:100%;height:292px;border-radius:22px;object-fit:cover;background:#fff6f1}
+body.natal-campaign .natal-desserts__feature-content{grid-column:2;grid-row:1;position:relative;z-index:2}
+body.natal-campaign .natal-desserts__feature:not(:has(>.natal-desserts__photo)) .natal-desserts__feature-content{grid-column:1 / -1;max-width:700px;margin:auto;text-align:center}
+body.natal-campaign .natal-desserts__rank{position:absolute;left:34px;top:24px;z-index:3;display:inline-flex;align-items:center;padding:11px 17px;background:#a70046;color:#fff;border:1px solid #eac77a;border-radius:100px;font-weight:900;font-size:14px;box-shadow:0 6px 18px rgba(142,0,55,.17)}
+body.natal-campaign .natal-desserts__feature-content h3{font-size:clamp(30px,3.7vw,51px);line-height:1.15;margin:0 0 13px}
+body.natal-campaign .natal-desserts__feature-content p{color:#805267;font-size:17px;line-height:1.5;margin:0 0 17px}
+body.natal-campaign .natal-desserts__price{font-weight:800;color:#b72b61;font-size:clamp(17px,1.6vw,21px);margin:12px 0}
+body.natal-campaign .natal-desserts__cta{display:inline-flex;justify-content:center;align-items:center;text-align:center;gap:8px;padding:17px 25px;min-height:55px;border:1px solid #d6a35e;border-radius:100px;background:linear-gradient(115deg,#c52b66,#9d003e);color:white!important;font-weight:850;font-size:15px;text-decoration:none!important;box-shadow:0 9px 22px rgba(145,21,67,.2);cursor:pointer}
+body.natal-campaign .natal-desserts__cta:hover{filter:brightness(1.08)}
+body.natal-campaign .natal-desserts__controls{display:flex;gap:20px;justify-content:center;align-items:center;margin:17px 0 0;color:#7d3652;font-weight:900}
+body.natal-campaign .natal-desserts__controls button{width:47px;height:47px;border:1px solid #c99c65;border-radius:50%;background:white;color:#9a1648;cursor:pointer;font-size:29px;box-shadow:0 4px 16px rgba(88,38,48,.1)}
+body.natal-campaign .natal-desserts__controls span{min-width:60px;text-align:center}
+body.natal-campaign .natal-desserts__order{display:grid;grid-template-columns:.95fr 1.05fr;gap:35px;align-items:center;background:linear-gradient(125deg,#fffdfb,#fff2f3);border:1px solid #edc9d0;padding:clamp(20px,4vw,43px);border-radius:28px;box-shadow:0 14px 45px rgba(105,35,55,.07);scroll-margin-top:30px}
+body.natal-campaign .natal-desserts__order h3{font-size:clamp(28px,3.4vw,42px);line-height:1.19;margin:12px 0}
+body.natal-campaign .natal-desserts__order p{color:#79515f;line-height:1.65;margin:0}
+body.natal-campaign .natal-desserts__form{display:grid;gap:15px}
+body.natal-campaign .natal-desserts__form label{display:grid;gap:8px;font-size:14px;font-weight:800;color:#7f304d}
+body.natal-campaign .natal-desserts__form select,body.natal-campaign .natal-desserts__form input{width:100%;min-height:52px;border:1px solid #dfb6be;border-radius:13px;background:white;padding:12px 15px;color:#612039;font:inherit;font-size:16px}
+body.natal-campaign .natal-desserts__estimate{min-height:58px;border:1px dashed #dcb3ac;border-radius:14px;background:#fff7ef;padding:12px 16px;color:#805165;font-size:14px;line-height:1.45}
+body.natal-campaign .natal-desserts__cta--submit{width:100%;font:inherit;font-weight:850}
+body.natal-campaign .natal-desserts__catalog{margin-top:60px}
+body.natal-campaign .natal-desserts__catalog-head{text-align:center;margin:0 auto 32px;max-width:620px}
+body.natal-campaign .natal-desserts__catalog-head h3{font-size:clamp(28px,3vw,44px);margin:12px 0}
+body.natal-campaign .natal-desserts__catalog-head p{color:#79515f;line-height:1.5}
+body.natal-campaign .natal-desserts__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px;align-items:stretch}
+body.natal-campaign .natal-desserts__card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #edc4cb;border-radius:21px;background:#fff;box-shadow:0 8px 20px rgba(115,28,57,.07)}
+body.natal-campaign .natal-desserts__card-photo{height:205px;display:block;background:#fff4ef;overflow:hidden}
+body.natal-campaign .natal-desserts__card-photo .natal-desserts__photo,body.natal-campaign .natal-desserts__card-photo .natal-desserts__no-photo{height:100%;width:100%;object-fit:cover;transition:transform .2s}
+body.natal-campaign .natal-desserts__card-photo:hover .natal-desserts__photo{transform:scale(1.035)}
+body.natal-campaign .natal-desserts__no-photo{display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(135deg,#f8e8e6,#fff9f1);color:#95526c;font-weight:750}
+body.natal-campaign .natal-desserts__card-body{display:flex;flex:1;flex-direction:column;gap:10px;padding:20px}
+body.natal-campaign .natal-desserts__card-body h4{font-size:clamp(20px,2vw,25px);line-height:1.2;margin:0}
+body.natal-campaign .natal-desserts__card-description{margin:0;color:#805f6c;font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body.natal-campaign .natal-desserts__card-actions{display:grid;gap:8px;margin-top:auto;padding-top:12px}
+body.natal-campaign .natal-desserts__card-actions a{display:flex;align-items:center;justify-content:center;text-align:center;border-radius:100px;padding:12px 8px;font-size:13px;font-weight:800;text-decoration:none;min-height:43px}
+body.natal-campaign .natal-desserts__card-details{border:1px solid #e8c6cc;color:#7c2847;background:white}
+body.natal-campaign .natal-desserts__card-whats{color:#fff;background:linear-gradient(120deg,#e8387e,#ae1959)}
+body.natal-campaign .natal-desserts__loading,body.natal-campaign .natal-desserts__fallback{grid-column:1/-1;margin:0;padding:30px;text-align:center;background:white;border:1px solid #e5c6c9;border-radius:20px}
+body.natal-campaign .natal-desserts__availability{margin:25px 0;text-align:center;color:#7d5261}
+body.natal-campaign .natal-desserts__availability-link{display:inline-block;margin-left:8px;color:#ad1957;font-weight:800}
+body.natal-campaign .natal-desserts :is(a,button,select,input):focus-visible{outline:3px solid #be1f5e;outline-offset:3px}
+@media(max-width:1000px){body.natal-campaign .natal-desserts__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+ body.natal-campaign .natal-desserts{padding:36px 12px 58px}
+ body.natal-campaign .natal-desserts__art{width:100%;max-width:640px}
+ body.natal-campaign .natal-desserts__header{margin-bottom:25px}
+ body.natal-campaign .natal-desserts__feature{min-height:0;grid-template-columns:1fr;gap:12px;padding:69px 20px 26px}
+ body.natal-campaign .natal-desserts__feature>.natal-desserts__photo,body.natal-campaign .natal-desserts__feature>.natal-desserts__no-photo{grid-column:1;grid-row:auto;height:clamp(180px,58vw,310px)}
+ body.natal-campaign .natal-desserts__feature-content{grid-column:1!important;grid-row:auto;text-align:center}
+ body.natal-campaign .natal-desserts__feature-content h3{font-size:clamp(28px,8vw,40px)}
+ body.natal-campaign .natal-desserts__rank{left:20px;top:20px}
+ body.natal-campaign .natal-desserts__ranking{margin-bottom:34px}
+ body.natal-campaign .natal-desserts__order{grid-template-columns:1fr;gap:23px;padding:22px}
+ body.natal-campaign .natal-desserts__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ body.natal-campaign .natal-desserts__card-photo{height:clamp(120px,32vw,225px)}
+ body.natal-campaign .natal-desserts__card-body{padding:12px;gap:9px}
+ body.natal-campaign .natal-desserts__card-body h4{font-size:clamp(17px,4.5vw,22px)}
+ body.natal-campaign .natal-desserts__card-description{display:none}
+ body.natal-campaign .natal-desserts__price{font-size:15px}
+ body.natal-campaign .natal-desserts__card-actions a{font-size:12px}
+}
+@media(max-width:370px){body.natal-campaign .natal-desserts__grid{grid-template-columns:1fr}body.natal-campaign .natal-desserts__card-photo{height:220px}}
+@media(prefers-reduced-motion:reduce){body.natal-campaign .natal-desserts__photo{transition:none!important}body.natal-campaign .natal-desserts__rail{scroll-behavior:auto!important}}

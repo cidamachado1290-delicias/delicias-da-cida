@@ -113,6 +113,52 @@
         <p class="natal-back"><a href="/catalogo.html">Explorar catálogo completo <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
+    <!-- FLOW OS: vitrine sazonal autonoma, fonte oficial de produtos preservada. -->
+    <section class="natal-desserts" id="delicias-de-natal" aria-labelledby="natal-desserts-title">
+      <div class="natal-desserts__inner">
+        <div class="natal-desserts__header">
+          <img class="natal-desserts__art" src="/natal/assets/sobremesas-de-natal-oficial.jpeg" width="1536" height="768" loading="lazy" decoding="async" alt="Delícias da Cida — Sobremesas de Natal" />
+          <span class="natal-desserts__eyebrow">Feitas para compartilhar ✨</span>
+          <h2 id="natal-desserts-title">Delícias de Natal</h2>
+          <p>A tradição da sua mesa, com o carinho artesanal de sempre. Descubra os três queridinhos e escolha a sobremesa para sua celebração.</p>
+        </div>
+        <div class="natal-desserts__ranking" aria-label="Os três destaques de Natal">
+          <div class="natal-desserts__rail" id="natal-desserts-rail" tabindex="0" role="region" aria-label="Carrossel de sobremesas mais pedidas">
+            <article class="natal-desserts__feature" data-natal-feature="3424"><span class="natal-desserts__rank">🥇 TOP 1</span><div class="natal-desserts__feature-content" id="natal-feature-paulista"><h3>Torta Paulista</h3><p>Um clássico especial para a mesa de Natal.</p><a href="/produto.html?id=3424" class="natal-desserts__cta">Conhecer a Torta Paulista →</a></div></article>
+            <article class="natal-desserts__feature" data-natal-feature="3407"><span class="natal-desserts__rank">🥈 TOP 2</span><div class="natal-desserts__feature-content" id="natal-feature-taca"><h3>Sobremesa na Taça</h3><p>Camadas de sabor para celebrar em família.</p><a href="/produto.html?id=3407" class="natal-desserts__cta">Conhecer as sobremesas na taça →</a></div></article>
+            <article class="natal-desserts__feature" data-natal-feature="bolos"><span class="natal-desserts__rank">🥉 TOP 3</span><div class="natal-desserts__feature-content" id="natal-feature-bolos"><h3>Bolos Personalizados</h3><p>Escolha o recheio e o peso do bolo para sua celebração.</p><a href="#natal-desserts-bolos" class="natal-desserts__cta">Escolher recheio e peso →</a></div></article>
+          </div>
+          <div class="natal-desserts__controls" aria-label="Navegação das sobremesas">
+            <button type="button" id="natal-desserts-prev" aria-label="Destaque anterior">‹</button>
+            <span id="natal-desserts-count" aria-live="polite">1 de 3</span>
+            <button type="button" id="natal-desserts-next" aria-label="Próximo destaque">›</button>
+          </div>
+        </div>
+        <div class="natal-desserts__order" id="natal-desserts-bolos">
+          <div class="natal-desserts__order-intro"><span class="natal-desserts__eyebrow">Seu Natal, do seu jeito</span><h3>Monte o bolo da sua celebração</h3><p>Primeiro escolha a categoria do recheio, depois informe o peso desejado. O valor é por quilo; a Cida confirma o peso final, os sabores e a disponibilidade.</p></div>
+          <form id="natal-desserts-cake-form" class="natal-desserts__form">
+            <label for="natal-desserts-filling">Categoria de recheio
+              <select id="natal-desserts-filling" required>
+                <option value="">Escolha a categoria</option>
+                <option value="2743">Recheios Básicos</option>
+                <option value="2744">Recheios Nobres</option>
+                <option value="2745">Recheios Especiais</option>
+                <option value="2746">Recheios Super Especiais</option>
+              </select>
+            </label>
+            <label for="natal-desserts-weight">Peso desejado em kg
+              <input id="natal-desserts-weight" type="number" inputmode="decimal" min="0.1" max="50" step="any" placeholder="Ex.: 2,5" required />
+            </label>
+            <div class="natal-desserts__estimate" id="natal-desserts-estimate" aria-live="polite">Escolha o recheio e informe o peso para consultar a estimativa.</div>
+            <button type="submit" class="natal-desserts__cta natal-desserts__cta--submit">Solicitar orçamento pelo WhatsApp →</button>
+          </form>
+        </div>
+        <div class="natal-desserts__catalog">
+          <div class="natal-desserts__catalog-head"><span class="natal-desserts__eyebrow">Uma mesa repleta de carinho</span><h3>Mais delícias para o Natal</h3><p>Produtos do catálogo oficial, com fotos e opções originais. Consulte a disponibilidade para a data desejada.</p></div>
+          <div class="natal-desserts__grid" id="natal-desserts-grid" aria-live="polite"><p class="natal-desserts__loading">Carregando as delícias do catálogo...</p></div>
+        </div>
+      </div>
+    </section>
     <!-- A home original foi mantida abaixo sem alterações nas seções. -->
 
     <section class="hero hero-01">
@@ -594,6 +640,7 @@
   <script src="supabase-catalog-adapter.js"></script>
   <script src="products.js"></script>
   <script src="natal/natal.js" defer></script>
+  <script src="natal/delicias-natal.js" defer></script>
   <script src="catalogo-premium.js"></script>
   <script src="site-config.js"></script>
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
