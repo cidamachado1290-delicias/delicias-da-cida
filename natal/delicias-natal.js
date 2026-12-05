@@ -164,7 +164,12 @@
     if (!grid) return;
     initCarousel();
     try {
-      const response=await fetch(PRODUCTS_URL,{headers:{Accept:'application/json'}});
+      // O catalogo e redirecionado ao Supabase pelo adaptador oficial.
+      // Limite evita deixar a vitrine eternamente na mensagem "Carregando...".
+      const response=await Promise.race([
+        fetch(PRODUCTS_URL,{headers:{Accept:'application/json'}}),
+        new Promise((_,reject)=>setTimeout(()=>reject(new Error('Tempo limite do catalogo: 18s')),18000))
+      ]);
       if (!response.ok) throw new Error(`Catalogo ${response.status}`);
       const products=await response.json();
       if (!Array.isArray(products) || !products.length) throw new Error('Catalogo sem registros');
