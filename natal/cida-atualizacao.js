@@ -1,0 +1,2 @@
+/* FLOW OS | Pavetone gallery | natal only */
+(function(){'use strict';function run(){const main=document.getElementById('cida-pavetone-main');if(!main)return;const btns=Array.from(document.querySelectorAll('[data-pavetone-src]'));btns.forEach(b=>b.addEventListener('click',()=>{main.src=b.dataset.pavetoneSrc;main.alt=b.dataset.pavetoneAlt||'Pavetone';btns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}));}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();})();

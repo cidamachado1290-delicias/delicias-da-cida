@@ -217,3 +217,25 @@ body.natal-campaign .natal-desserts :is(a,button,select,input):focus-visible{out
 }
 @media(max-width:370px){body.natal-campaign .natal-desserts__grid{grid-template-columns:1fr}body.natal-campaign .natal-desserts__card-photo{height:220px}}
 @media(prefers-reduced-motion:reduce){body.natal-campaign .natal-desserts__photo{transition:none!important}body.natal-campaign .natal-desserts__rail{scroll-behavior:auto!important}}
+
+/* FLOW OS | Nova vitrine isolada em /natal/ */
+body.natal-campaign .cida-extras{margin:45px auto 60px;max-width:1170px}
+body.natal-campaign .cida-extras>header{text-align:center;max-width:750px;margin:0 auto 28px}
+body.natal-campaign .cida-extras h3,body.natal-campaign .cida-pavetone h3{font-family:'Playfair Display',Georgia,serif;color:#622039;font-size:clamp(30px,3.2vw,44px);margin:10px 0}
+body.natal-campaign .cida-extras p,body.natal-campaign .cida-pavetone p{color:#805267;line-height:1.6}
+body.natal-campaign .cida-extra-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+body.natal-campaign .cida-extra-card{min-width:0;background:white;border:1px solid #edc4cb;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 9px 30px rgba(110,35,60,.08)}
+body.natal-campaign .cida-extra-card>img{display:block;width:100%;height:230px;object-fit:cover}
+body.natal-campaign .cida-extra-card>div{display:flex;flex:1;flex-direction:column;gap:11px;padding:20px}
+body.natal-campaign .cida-extra-card h4{font-family:'Playfair Display',Georgia,serif;font-size:24px;line-height:1.2;color:#622039;margin:0}
+body.natal-campaign .cida-extra-card small{color:#7d5466;font-size:12px}
+body.natal-campaign .cida-extra-card strong,body.natal-campaign .cida-pavetone strong{color:#b72461;font-size:27px}
+body.natal-campaign .cida-extra-card a{display:block;text-align:center;margin-top:auto;padding:14px 8px;border-radius:28px;color:white;background:#a41b50;font-weight:800;text-decoration:none;font-size:13px}
+body.natal-campaign .cida-pavetone{max-width:1170px;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:35px;margin:0 auto;background:linear-gradient(120deg,#fff,#fff1f4);border:1px solid #edc4cb;border-radius:28px;padding:clamp(22px,4vw,40px)}
+body.natal-campaign .cida-pavetone-main{width:100%;height:310px;object-fit:cover;border-radius:17px;display:block}
+body.natal-campaign .cida-pavetone-thumbs{display:flex;gap:9px;margin-top:9px}
+body.natal-campaign .cida-pavetone-thumbs button{width:81px;height:65px;padding:2px;border:2px solid transparent;border-radius:11px;background:white;cursor:pointer}
+body.natal-campaign .cida-pavetone-thumbs button[aria-pressed=true]{border-color:#b72461}
+body.natal-campaign .cida-pavetone-thumbs img{width:100%;height:100%;object-fit:cover;border-radius:7px}
+body.natal-campaign .cida-extras :is(a,button):focus-visible,body.natal-campaign .cida-pavetone :is(a,button):focus-visible{outline:3px solid #be1f5e;outline-offset:3px}
+@media(max-width:760px){body.natal-campaign .cida-extra-cards{grid-template-columns:1fr;max-width:510px;margin:auto}body.natal-campaign .cida-extra-card>img{height:clamp(205px,64vw,310px)}body.natal-campaign .cida-pavetone{grid-template-columns:1fr;gap:18px;padding:18px}body.natal-campaign .cida-pavetone-main{height:clamp(220px,65vw,340px)}}

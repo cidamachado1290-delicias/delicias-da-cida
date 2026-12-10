@@ -37,7 +37,7 @@
     4259: product(4259, 'Torta Cheesecake', 'https://deliciasdacidapba.com.br/produto/torta-cheesecake/', 'de R$84,90/kg', 58, 'Tortas Doces', 'Cheesecake com opções de frutas vermelhas, frutas amarelas ou chocolate, em base de biscoito, bolo de chocolate, bolo branco ou Red Velvet com creme especial de cream cheese.'),
     4243: product(4243, 'Torta de Vitrine', 'https://deliciasdacidapba.com.br/produto/torta-de-vitrine/', 'de R$74,90/kg', 58, 'Tortas Doces', 'Torta de vitrine com massas de biscoito de maisena, bolo de chocolate, bolo branco ou Red Velvet, combinadas com creme especial de ninho, chocolate branco, Nutella e doce de leite.'),
     4230: product(4230, 'Sobremesa na Travessa', 'https://deliciasdacidapba.com.br/produto/sobremesa-na-travessa/', 'de R$59,90 a R$119,90', 58, 'Tortas Doces', 'Sobremesa com massa especial de pão de mel, recheio de doce de leite e ganache de chocolate nobre. Disponível em travessa P e G.'),
-    3407: product(3407, 'Sobremesa na Taça', 'https://deliciasdacidapba.com.br/produto/sobremesa-na-taca/', 'de R$79,90 a R$99,90/kg', 58, 'Tortas Doces', 'Sobremesa na taça com opções cremosas como Ninho trufado com chocolate nobre e morango, chocolatuda com brigadeiro trufado e versões com chocotone e decoração especial.'),
+    3407: product(3407, 'Sobremesa na Taça', 'https://deliciasdacidapba.com.br/produto/sobremesa-na-taca/', 'R$119,90/kg', 58, 'Tortas Doces', 'Sobremesa na taça com opções cremosas como Ninho trufado com chocolate nobre e morango, chocolatuda com brigadeiro trufado e versões com chocotone e decoração especial.'),
     3260: product(3260, 'Zuppa Inglesa', 'https://deliciasdacidapba.com.br/produto/zuppa-inglesa/', 'de R$44,90 a R$69,90/kg', 58, 'Tortas Doces', 'Zuppa inglesa com suspiro e chantininho, opções de creme quatro leites com morango/frutas e ganache de doce de leite, ou creme belga branco com morango, coco e ganache.'),
     9001: product(9001, 'Docinhos Gourmet | @deliciasdacidapba', 'https://deliciasdacidapba.com.br/produto/docinhos-gourmet-deliciasdacidapba/', 'R$125,00 / 100 unidades', 999, 'Docinhos Gourmet', 'Docinhos gourmet artesanais para festas, casamentos e momentos especiais. Opções clássicas: Brigadeiro, Beijinho, Casadinho e Brigadeiro Bicho de Pé.'),
     5167: product(5167, 'Docinhos Zero Gluten, Zero Lactose', 'https://deliciasdacidapba.com.br/produto/docinhos-zero-gluten-zero-lactose/', 'a partir de R$1,75', 91, 'Confeitaria Inclusiva', 'Docinhos zero glúten e zero lactose feitos artesanalmente, com pedido mínimo de 50 unidades e sabores como brigadeiro no chocolate escuro.'),
@@ -463,8 +463,60 @@
     }
     renderProductPage(product);
   }
+  /* FLOW OS | Sobremesa na Taça: selecao orientativa, sem alterar banco */
+  function cidaTacaHtml(){
+    return `<section class="cida-taca-builder" aria-labelledby="cida-taca-title"><h2 id="cida-taca-title">Sua Taça, do Seu Jeito</h2>
+    <p>R$ 119,90/kg. Escolha 1 massa, 1 recheio, até 2 frutas e quantos adicionais desejar.</p>
+    <form id="cida-taca-form">
+      <label>1. Escolha 1 tipo de massa<select name="massa" required><option value="">Selecione</option><option>Massa branca</option><option>Massa de chocolate</option></select></label>
+      <label>2. Escolha 1 tipo de recheio<select name="recheio" required><option value="">Selecione</option><option>Quatro Leites</option><option>Brigadeiro Trufado</option><option>Ganache de Doce de Leite</option><option>Brigadeiro de Ninho</option></select></label>
+      <fieldset><legend>3. Escolha até 2 tipos de frutas</legend><label><input type="checkbox" name="fruta" value="Morango">Morango</label><label><input type="checkbox" name="fruta" value="Pêssego">Pêssego</label><label><input type="checkbox" name="fruta" value="Abacaxi">Abacaxi</label></fieldset>
+      <fieldset><legend>4. Adicionais à vontade — R$ 15,00 cada</legend><label><input type="checkbox" name="add" value="Nutella">Nutella</label><label><input type="checkbox" name="add" value="Nozes">Nozes</label><label><input type="checkbox" name="add" value="Bombom">Bombom</label><label class="cida-taca-other">Outra ideia sob consulta<input name="outro" type="text" maxlength="100" placeholder="Opcional"></label></fieldset>
+      <label>Peso desejado em kg<input type="number" name="kg" min="0.5" max="20" step="0.1" value="1" required></label>
+      <label class="cida-taca-own"><input type="checkbox" name="propria">Levarei minha própria taça (desconto de R$ 5,00 no pedido)</label>
+      <div class="cida-taca-estimate" id="cida-taca-estimate" aria-live="polite"></div>
+      <button type="submit">Enviar minhas escolhas pelo WhatsApp →</button>
+    </form><p class="cida-taca-hint">Não encontrou seu ingrediente favorito? A Cida personaliza a sua taça sob consulta. Peso final, valores e disponibilidade serão confirmados no WhatsApp. Se preferir, utilizamos nossa embalagem especial de apresentação.</p>
+    </section>`;
+  }
+  function bindCidaTaca(root){
+    const form=root.querySelector('#cida-taca-form');if(!form)return;
+    const output=root.querySelector('#cida-taca-estimate');
+    const checked=name=>[...form.querySelectorAll(`input[name="${name}"]:checked`)].map(x=>x.value);
+    const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+    function calculate(){
+      const kg=Number(form.elements.kg.value);if(!Number.isFinite(kg)||kg<.5||kg>20){output.textContent='Informe um peso válido entre 0,5 e 20 kg.';return null;}
+      if(checked('fruta').length>2){output.textContent='Selecione no máximo duas frutas.';return null;}
+      const add=checked('add').length*15;
+      const discount=form.elements.propria.checked?5:0;
+      const total=119.90*kg+add-discount;
+      output.textContent=`Estimativa: ${money(total)} (${money(119.90*kg)} de base, ${money(add)} em adicionais${discount?', menos R$ 5,00 de desconto':''}). Sujeito a confirmação.`;
+      return {kg,total};
+    }
+    form.querySelectorAll('input[name="fruta"]').forEach(x=>x.addEventListener('change',()=>{if(checked('fruta').length>2){x.checked=false;output.textContent='Escolha até duas frutas.';}else calculate();}));
+    form.addEventListener('input',calculate);form.addEventListener('change',calculate);
+    form.addEventListener('submit',event=>{
+      event.preventDefault();if(!form.reportValidity())return;
+      const result=calculate();if(!result)return;
+      const values=new FormData(form);const selected=checked('add');const other=String(values.get('outro')||'').trim();
+      const message=`Olá, Cida! Quero encomendar Sobremesa na Taça. Massa: ${values.get('massa')}. Recheio: ${values.get('recheio')}. Frutas: ${checked('fruta').join(', ')||'Nenhuma'}. Adicionais: ${selected.join(', ')||'Nenhum'}.${other?' Outra ideia sob consulta: '+other+'.':''} Peso estimado: ${result.kg.toLocaleString('pt-BR')} kg. Apresentação: ${form.elements.propria.checked?'Minha própria taça (-R$ 5,00)':'Embalagem especial da Cida'}. Estimativa: ${money(result.total)}. Pode confirmar peso final, ingredientes, disponibilidade, prazo e preço?`;
+      window.open('https://wa.me/5567981032677?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+    });
+    calculate();
+  }
   function renderProductPage(product){
     const page = $('#productPage');
+    if(Number(product.id) === 3407){
+      const folder='/natal/assets/atualizacao-2026-12/';
+      const newPhotos=['taca-cida-01.webp','taca-cida-02.webp','taca-cida-03.webp','taca-cida-04.webp','taca-cida-05.webp','taca-cida-06.webp','taca-cida-07.webp','taca-cida-08.webp'];
+      const existing=Array.isArray(product.images)?product.images:[];
+      product=Object.assign({},product,{images:existing.concat(newPhotos.map((file,index)=>({src:folder+file,thumbnail:folder+file,alt:'Sobremesa na Taça da Cida, foto '+(index+1)})))});
+    }
+    if(Number(product.id) === 5347){
+      const folder='/natal/assets/atualizacao-2026-12/';
+      const photos=['chocotone-pistache-inteiro-cida.webp','chocotone-pistache-cortado-cida.webp','chocotone-pistache-fatia-cida.webp'];
+      product=Object.assign({},product,{images:photos.map((file,index)=>({src:folder+file,thumbnail:folder+file,alt:'Chocotone Trufado de Pistache e Nutella, foto '+(index+1)}))});
+    }
     const name = product.name || 'Produto do cat\u00e1logo';
     const displayName = name.replace(/^\s*\d+\)\s*/, '');
     const price = priceLabel(product);
@@ -483,6 +535,7 @@
           <strong class="price-label big">${esc(price)}</strong>
           ${summary ? `<p class="premium-product-summary">${esc(summary)}</p>` : ''}
           ${premiumHighlights(product)}
+          ${Number(product.id)===3407?cidaTacaHtml():''}
           <div class="detail-actions">
             <a class="btn btn-primary" href="${orderHref}" target="_blank" rel="noopener">Pedir pelo WhatsApp \u2192</a>
             <a class="btn btn-ghost-dark" href="catalogo.html">Ver outras del\u00edcias</a>
@@ -496,6 +549,7 @@
       </div>
     </section>`;
     bindGalleries(page);
+    if(Number(product.id)===3407)bindCidaTaca(page);
     document.title = `${displayName} | Del\u00edcias da Cida`;
   }
   async function initCategoryPage(){

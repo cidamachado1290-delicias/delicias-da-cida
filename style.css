@@ -866,3 +866,22 @@ select#pessoas{appearance:auto}
     text-size-adjust: 100%;
   }
 }
+
+/* FLOW OS | Tela do produto Sobremesa na Taca: unico escopo */
+.cida-taca-builder{margin:22px 0;padding:20px;border:1px solid #e9c3d0;border-radius:23px;background:#fff8f9}
+.cida-taca-builder h2{color:#622039;font-family:'Playfair Display',Georgia,serif;font-size:30px;margin:0 0 10px}
+.cida-taca-builder p{color:#805267;line-height:1.55}
+.cida-taca-builder form{display:grid;gap:14px}
+.cida-taca-builder form>label{display:grid;gap:7px;font-size:14px;font-weight:800;color:#73324f}
+.cida-taca-builder :is(select,input[type=number],input[type=text]){display:block;width:100%;min-height:48px;border:1px solid #dbb2c0;border-radius:12px;padding:10px 12px;font-size:16px;background:white;color:#582b40}
+.cida-taca-builder fieldset{border:1px solid #ead0d8;border-radius:13px;display:grid;gap:10px;padding:13px;min-width:0}
+.cida-taca-builder legend{font-size:14px;color:#73324f;font-weight:800}
+.cida-taca-builder fieldset>label{display:flex;align-items:center;gap:9px;font-size:14px;color:#663249}
+.cida-taca-builder fieldset>.cida-taca-other{display:grid;align-items:stretch}
+.cida-taca-builder input[type=checkbox]{width:18px;height:18px;accent-color:#b32261;flex:0 0 18px}
+.cida-taca-builder .cida-taca-own{display:flex;align-items:flex-start;gap:9px}
+.cida-taca-builder .cida-taca-estimate{padding:14px;border:1px dashed #e2b6c3;border-radius:12px;color:#a81757;font-size:14px;font-weight:800}
+.cida-taca-builder button[type=submit]{min-height:52px;border:0;border-radius:32px;background:#b32261;color:white;font:inherit;font-weight:800;cursor:pointer}
+.cida-taca-builder .cida-taca-hint{font-size:12px;color:#805267;margin:12px 0 0}
+.cida-taca-builder :is(button,select,input):focus-visible{outline:3px solid #b32261;outline-offset:3px}
+@media(max-width:650px){.cida-taca-builder{padding:15px}}
