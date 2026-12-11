@@ -239,3 +239,17 @@ body.natal-campaign .cida-pavetone-thumbs button[aria-pressed=true]{border-color
 body.natal-campaign .cida-pavetone-thumbs img{width:100%;height:100%;object-fit:cover;border-radius:7px}
 body.natal-campaign .cida-extras :is(a,button):focus-visible,body.natal-campaign .cida-pavetone :is(a,button):focus-visible{outline:3px solid #be1f5e;outline-offset:3px}
 @media(max-width:760px){body.natal-campaign .cida-extra-cards{grid-template-columns:1fr;max-width:510px;margin:auto}body.natal-campaign .cida-extra-card>img{height:clamp(205px,64vw,310px)}body.natal-campaign .cida-pavetone{grid-template-columns:1fr;gap:18px;padding:18px}body.natal-campaign .cida-pavetone-main{height:clamp(220px,65vw,340px)}}
+
+/* FLOW OS | Homologacao responsiva: fotos completas, sem recorte */
+body.natal-campaign .cida-extra-card>img{height:auto;aspect-ratio:950/505;object-fit:contain;background:#fff6f1}
+body.natal-campaign .cida-extra-card>div{min-width:0}
+body.natal-campaign .cida-pavetone>div{min-width:0}
+body.natal-campaign .cida-pavetone-main{height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff6f1}
+body.natal-campaign .cida-pavetone-thumbs img{object-fit:contain;background:#fff6f1}
+body.natal-campaign .cida-guirlanda{margin:24px auto 0}
+body.natal-campaign .cida-guirlanda-photo{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:17px;background:#fff6f1}
+body.natal-campaign .cida-guirlanda-options{display:grid;gap:12px;margin-top:18px}
+body.natal-campaign .cida-guirlanda-option{min-width:0;display:grid;gap:8px;padding:16px;border:1px solid #edc4cb;border-radius:17px;background:#fff}
+body.natal-campaign .cida-guirlanda-option span{color:#622039;font-weight:750}
+body.natal-campaign .cida-guirlanda-option a{width:100%;box-sizing:border-box}
+@media(max-width:760px){body.natal-campaign .cida-extra-card>img{height:auto;aspect-ratio:auto}body.natal-campaign .cida-pavetone-main{height:auto;aspect-ratio:4/3}body.natal-campaign .cida-guirlanda-photo{max-height:540px}body.natal-campaign .cida-guirlanda-option{padding:12px}}
