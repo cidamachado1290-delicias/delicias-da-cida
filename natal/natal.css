@@ -253,3 +253,10 @@ body.natal-campaign .cida-guirlanda-option{min-width:0;display:grid;gap:8px;padd
 body.natal-campaign .cida-guirlanda-option span{color:#622039;font-weight:750}
 body.natal-campaign .cida-guirlanda-option a{width:100%;box-sizing:border-box}
 @media(max-width:760px){body.natal-campaign .cida-extra-card>img{height:auto;aspect-ratio:auto}body.natal-campaign .cida-pavetone-main{height:auto;aspect-ratio:4/3}body.natal-campaign .cida-guirlanda-photo{max-height:540px}body.natal-campaign .cida-guirlanda-option{padding:12px}}
+
+/* FLOW OS | Artes responsivas aprovadas: guirlanda e bombom */
+body.natal-campaign .cida-bombom-picture,body.natal-campaign .cida-guirlanda-picture{display:block;width:100%;min-width:0}
+body.natal-campaign .cida-bombom-picture img{display:block;width:100%;height:auto;aspect-ratio:950/505;object-fit:contain;background:#fff6f1}
+body.natal-campaign .cida-guirlanda-picture img{display:block;width:100%;height:auto;object-fit:contain;border-radius:17px}
+@media(min-width:761px){body.natal-campaign .cida-guirlanda{grid-template-columns:1fr;gap:24px}body.natal-campaign .cida-guirlanda-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){body.natal-campaign .cida-bombom-picture img{aspect-ratio:auto}body.natal-campaign .cida-guirlanda-options{grid-template-columns:1fr}}
